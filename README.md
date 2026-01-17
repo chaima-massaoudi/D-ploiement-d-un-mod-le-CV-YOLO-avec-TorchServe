@@ -500,9 +500,7 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ## ⭐ Remerciements
 
 - **Dr. Salah Gontara** - Enseignant du cours MLOps
-- **Ultralytics** - YOLOv8
-- **PyTorch Team** - TorchServe
-- **FastAPI Team** - Framework API
+
 
 ---
 
